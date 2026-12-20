@@ -4,6 +4,9 @@ I'm a full stack web developer from Port Harcourt, Nigeria, and a proud graduate
 
 I use AI tools to move faster, but I plan the structure, review the code and make sure I understand how everything works.
 
+🌍 Based in Port Harcourt, Nigeria (WAT, UTC+1), open to remote work
+🔗 Portfolio: [uwaje-justice-portfolio.vercel.app](https://uwaje-justice-portfolio.vercel.app)
+
 ### Tech I use most
 
 **Front end**
@@ -28,6 +31,12 @@ I use AI tools to move faster, but I plan the structure, review the code and mak
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+**AI tools**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge)
+
 ### Currently
 
 - Taking on freelance projects
@@ -37,3 +46,4 @@ I use AI tools to move faster, but I plan the structure, review the code and mak
 ### Get in touch
 
 📧 uwajejusticedev@gmail.com
+🔗 [Portfolio](https://uwaje-justice-portfolio.vercel.app)
