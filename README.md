@@ -1,8 +1,10 @@
 # Hi, I'm Justice 👋
 
-I'm a full stack web developer from Port Harcourt, Nigeria, and a proud graduate of The Odin Project. I learn by building, and I like turning real problems into simple web apps that work.
+I build web solutions that solve real business problems.
 
-I use AI tools to move faster, but I plan the structure, review the code and make sure I understand how everything works.
+I'm a full stack web developer from Port Harcourt, Nigeria. I studied Computer Science (ND) and Software and Web Development (HND) at Akwa Ibom State Polytechnic, and during my HND I started teaching myself full stack development through The Odin Project. I learn best by building, so I built, got stuck, and worked my way out.
+
+I use AI tools to move faster, but I stay in control of what I build: I plan the structure, review what's written, and make sure I understand how it works.
 
 🌍 Based in Port Harcourt, Nigeria (WAT, UTC+1), open to remote work
 🔗 Portfolio: [uwaje-justice-portfolio.vercel.app](https://uwaje-justice-portfolio.vercel.app)
@@ -46,4 +48,4 @@ I use AI tools to move faster, but I plan the structure, review the code and mak
 ### Get in touch
 
 📧 uwajejusticedev@gmail.com
-🔗 [Portfolio](https://uwaje-justice-portfolio.vercel.app)
+💬 [WhatsApp](https://wa.me/2348136725633)
