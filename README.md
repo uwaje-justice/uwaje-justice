@@ -8,7 +8,7 @@ I use AI tools to move faster, but I stay in control of what I build. I plan the
 
 🌍 Based in Port Harcourt, Nigeria (WAT, UTC+1), open to remote work
 
-🔗 [uwaje-justice-portfolio.vercel.app](https://uwaje-justice-portfolio.vercel.app)
+🔗 [uwaje-justice.vercel.app](https://uwaje-justice.vercel.app)
 
 ### Tech I use most
 
